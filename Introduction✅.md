@@ -1,5 +1,3 @@
-# Introduction ✅
-
 ## What different between git and gitHub
 <img width="600px" src="https://imageproxy.ifunny.co/crop:x-20,resize:640x,quality:90x75/images/4041eea278a5da82fb428634adf4f0c03ef19d447f95a6e2697a3a011730f7a2_1.jpg"/>
 
