@@ -1,4 +1,4 @@
-# Welcome to the git-flow-milkyway wiki!
+**Welcome to the git-flow-milkyway wiki!**
 
 ## Table of content
 
